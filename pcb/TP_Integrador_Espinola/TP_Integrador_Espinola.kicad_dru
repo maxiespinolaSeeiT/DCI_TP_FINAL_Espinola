@@ -4,3 +4,15 @@
     (condition "A.memberOfFootprint('U1')")
     (constraint clearance (min 0.15mm))
 )
+(rule "Clearance_U2"
+    (condition "A.memberOfFootprint('U2')")
+    (constraint clearance (min 0.15mm))
+)
+(rule "Clearance_U2"
+    (condition "A.memberOfFootprint('U3')")
+    (constraint clearance (min 0.15mm))
+)
+(rule "Clearance_J4"
+    (condition "A.memberOfFootprint('J4')")
+    (constraint clearance (min 0.15mm))
+)
