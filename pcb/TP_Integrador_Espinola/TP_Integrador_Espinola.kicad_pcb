@@ -5832,7 +5832,7 @@
 		)
 	)
 	(gr_text "Cargador Batería Litio TP4056 - 1A"
-		(at 143.1 89.3 0)
+		(at 143.4 89 0)
 		(layer "F.SilkS")
 		(uuid "1a5965a5-84f5-45df-9aa6-b1dc6b919da9")
 		(effects
@@ -5883,6 +5883,19 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "Espínola Maximiliano A."
+		(at 137.6 116 0)
+		(layer "F.SilkS")
+		(uuid "4bd4c5e9-0b19-40d8-b641-c635d8b28c9e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.16)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "+"
 		(at 178.7135 99.29375 90)
 		(layer "F.SilkS")
@@ -5909,6 +5922,19 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "Designed in Argentina"
+		(at 155.3 115.9 0)
+		(layer "F.SilkS")
+		(uuid "bd094f0c-a9b7-4b23-bafa-0bd38b39ff91")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.16)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "Battery"
 		(at 180.1135 110.49375 90)
 		(layer "F.SilkS")
@@ -5917,6 +5943,19 @@
 			(font
 				(size 1 1)
 				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "PCB V1.0"
+		(at 171.7 115.7 0)
+		(layer "F.SilkS")
+		(uuid "ec12fcc9-b040-4404-ab00-62a18d86f236")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.16)
 				(bold yes)
 			)
 			(justify left bottom)
